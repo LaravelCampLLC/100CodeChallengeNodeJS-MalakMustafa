@@ -1,0 +1,4 @@
+Hello world
+this file for question 16
+to count the lines in the file
+bye!
